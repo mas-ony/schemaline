@@ -102,5 +102,9 @@ tells `Sales` from `sales`, such as a container started with `-e MSSQL_COLLATION
 | `ui` | Theme, the SQL editor, the grid, charts, Markdown |
 | `screens` | The pages |
 
-The icons are from [Lucide](https://lucide.dev) (ISC). Schemaline is not made by Microsoft and has no connection
-to it. SQL Server is a trademark of Microsoft.
+Schemaline is not made by Microsoft and has no connection to it. SQL Server is a trademark of Microsoft.
+
+## License
+
+MIT ([LICENSE](LICENSE)). The icons are from [Lucide](https://lucide.dev) and keep their own license, ISC
+([lucide-LICENSE.txt](app/src/main/assets/lucide-LICENSE.txt)).

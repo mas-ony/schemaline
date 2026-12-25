@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The pages' background, so starting the app does not flash another colour. -->
+    <color name="window">#FCFDFA</color>
+</resources>

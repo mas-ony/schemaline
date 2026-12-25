@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- A database: three discs on top of each other, with one picked out. -->
+    <path
+        android:fillColor="#B9DCC6"
+        android:pathData="M33 37.5v9a21 7.5 0 0 0 42 0v-9zM33 61.5a21 7.5 0 0 0 42 0v9a21 7.5 0 0 1 -42 0z" />
+    <path
+        android:fillColor="#E0A32E"
+        android:pathData="M33 49.5a21 7.5 0 0 0 42 0v9a21 7.5 0 0 1 -42 0z" />
+    <path
+        android:fillColor="#FBFDF8"
+        android:pathData="M33 37.5a21 7.5 0 1 0 42 0a21 7.5 0 1 0 -42 0z" />
+</vector>
